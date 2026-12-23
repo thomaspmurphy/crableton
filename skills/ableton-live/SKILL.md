@@ -112,6 +112,11 @@ displays it, and for quantized parameters the named settings in order. Use
 it. A raw `0.63` means nothing, whereas `"2.5 kHz"` and
 `value_items: ["LP", "HP", "BP", "Notch"]` tell you what you are setting.
 
+Envelopes take raw values, and some plugins (Valhalla, UADx) ignore or misread
+`display`: `references/parameter-mappings.md` has measured raw mappings for Live's
+mixer, stock devices, the Tropik plugins and several third-party plugins, and the
+method for measuring new ones.
+
 Set parameters by `parameter_name` rather than index where you can; indices
 shift between device versions. Use `set_device_parameters` to dial in several at
 once.
